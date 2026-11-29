@@ -3,47 +3,8 @@
     "user": {
       "contributionsCollection": {
         "contributionCalendar": {
-          "totalContributions": 730,
+          "totalContributions": 725,
           "weeks": [
-            {
-              "contributionDays": [
-                {
-                  "contributionCount": 2,
-                  "date": "2025-11-23",
-                  "color": "#9be9a8"
-                },
-                {
-                  "contributionCount": 0,
-                  "date": "2025-11-24",
-                  "color": "#ebedf0"
-                },
-                {
-                  "contributionCount": 5,
-                  "date": "2025-11-25",
-                  "color": "#9be9a8"
-                },
-                {
-                  "contributionCount": 5,
-                  "date": "2025-11-26",
-                  "color": "#9be9a8"
-                },
-                {
-                  "contributionCount": 3,
-                  "date": "2025-11-27",
-                  "color": "#9be9a8"
-                },
-                {
-                  "contributionCount": 2,
-                  "date": "2025-11-28",
-                  "color": "#9be9a8"
-                },
-                {
-                  "contributionCount": 0,
-                  "date": "2025-11-29",
-                  "color": "#ebedf0"
-                }
-              ]
-            },
             {
               "contributionDays": [
                 {
@@ -2038,6 +1999,45 @@
                 {
                   "contributionCount": 0,
                   "date": "2026-11-22",
+                  "color": "#ebedf0"
+                },
+                {
+                  "contributionCount": 0,
+                  "date": "2026-11-23",
+                  "color": "#ebedf0"
+                },
+                {
+                  "contributionCount": 6,
+                  "date": "2026-11-24",
+                  "color": "#9be9a8"
+                },
+                {
+                  "contributionCount": 0,
+                  "date": "2026-11-25",
+                  "color": "#ebedf0"
+                },
+                {
+                  "contributionCount": 0,
+                  "date": "2026-11-26",
+                  "color": "#ebedf0"
+                },
+                {
+                  "contributionCount": 0,
+                  "date": "2026-11-27",
+                  "color": "#ebedf0"
+                },
+                {
+                  "contributionCount": 0,
+                  "date": "2026-11-28",
+                  "color": "#ebedf0"
+                }
+              ]
+            },
+            {
+              "contributionDays": [
+                {
+                  "contributionCount": 0,
+                  "date": "2026-11-29",
                   "color": "#ebedf0"
                 }
               ]
